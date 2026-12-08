@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Andzile, design portfolio</title>
-  <meta name="description" content="Andzile B. Dlamini, a designer in Eswatini. Graphic design, motion, UX and product, web and photography in one place.">
+  <meta name="description" content="Andzile B. Dlamini, a designer in Eswatini. Open the folders to see graphic design, motion, UX and product, web and photography work.">
   <meta property="og:title" content="Andzile, design portfolio">
   <meta property="og:description" content="Graphic design, motion, UX and product, web and photography by Andzile B. Dlamini.">
   <meta property="og:image" content="assets/img/tini-ad-poster.jpg">
@@ -15,39 +15,23 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-
-  <header class="top" id="top">
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer">
-      <span class="burger" aria-hidden="true"><i></i><i></i></span>
-      <span class="menu-word">Menu</span>
-    </button>
-    <a class="mark" id="mark" href="#/" aria-label="Andzile, home">ANDZILE</a>
-    <nav class="top-links" aria-label="Main">
-      <a href="#/work/all" data-nav="work">Work</a>
-      <a href="#/about" data-nav="about">About</a>
-      <a href="#/about/contact" data-nav="contact">Contact</a>
+  <header class="menubar">
+    <a class="menubar-mark" href="#/" data-route="#/">Andzile</a>
+    <span class="menubar-role">Designer, Eswatini</span>
+    <nav class="menubar-right" aria-label="Quick links">
+      <a href="#/d/about" data-route="#/d/about">About</a>
+      <a href="#/d/contact" data-route="#/d/contact">Contact</a>
+      <a id="linkedin" target="_blank" rel="noopener">LinkedIn</a>
+      <time class="clock" id="clock" title="Time in Eswatini"></time>
     </nav>
   </header>
 
-  <div class="drawer-scrim" id="scrim" hidden></div>
-  <aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
-    <ul class="drawer-cats" id="drawerCats"></ul>
-    <ul class="drawer-small">
-      <li><a href="#/about">About</a></li>
-      <li><a href="#/about/contact">Contact</a></li>
-      <li><a id="drawerLinkedin" target="_blank" rel="noopener">LinkedIn</a></li>
-      <li><a id="drawerCases" target="_blank" rel="noopener">UX case studies</a></li>
-    </ul>
-    <p class="drawer-foot">Andzile B. Dlamini, designer in Eswatini.</p>
-  </aside>
-
-  <main id="main" tabindex="-1"></main>
-
-  <footer class="foot">
-    <p>Andzile B. Dlamini, designer in Eswatini. Open to remote work.</p>
-    <p><a id="footLinkedin" target="_blank" rel="noopener">LinkedIn</a> <a href="#/about/contact">Send a note</a></p>
-  </footer>
+  <main class="desktop" id="desktop">
+    <h1 class="wall-mark" aria-label="Andzile B. Dlamini, design portfolio">ANDZILE</h1>
+    <p class="wall-hint" id="hint">Tap a folder to open it.</p>
+    <ul class="icons" id="icons" aria-label="Desktop"></ul>
+    <div class="windows" id="windows"></div>
+  </main>
 
   <div class="lightbox" id="lightbox" hidden>
     <button class="lb-close" id="lbClose">Close</button>

@@ -1,31 +1,31 @@
 /*
-  All the work on the site lives here.
-  To add a project: copy one block, give it a unique `slug`, put the files in /assets
-  and list them under `tiles` (what shows in the grid) and `media` (the project page).
+  Everything on the desktop comes from this file.
 
-  disciplines: "graphic" | "motion" | "ux" | "web" | "photography"
-  media items:  { img: "path", alt: "" }
-                { video: "path", poster: "path" }
-                { row: ["path", "path", ...], alt: "" }   // phone screens side by side
-                { caption: "text" }                       // optional, after any item
+  DISCIPLINES are the folders on the desktop (in this order).
+  PROJECTS are the documents inside them. A project shows up in every
+  folder listed in its `disciplines`.
+
+  To add a project: copy one block, give it a unique `slug`, put the files in /assets.
+    tiles[0].cover   the thumbnail on the document icon
+    meta, body       the first page of the document
+    media            the following pages, one item per page:
+                       { img: "path", alt: "" }
+                       { video: "path", poster: "path" }
+                       { row: ["path", "path", ...], alt: "" }   // phone screens side by side
+                       { caption: "text" }                       // caption for the page before it
 */
 
 window.SITE = {
   name: "Andzile",
   fullName: "Andzile B. Dlamini",
   location: "Eswatini",
+  timeZone: "Africa/Mbabane",
   linkedin: "https://www.linkedin.com/in/andzile-billy-dlamini-4029a6223/",
   caseStudies: "https://billydot.com",
-  formAction: "https://formspree.io/f/mykgaqdk",
-  hero: [
-    { video: "assets/video/tini-ad-loop.mp4", poster: "assets/img/tini-ad-poster.jpg", slug: "tini-display-ad" },
-    { video: "assets/video/lumina-sale-loop.mp4", poster: "assets/img/lumina-sale-poster.jpg", slug: "lumina" },
-    { video: "assets/video/wordis-intentional-loop.mp4", poster: "assets/img/wordis-intentional-poster.jpg", slug: "wordis" }
-  ]
+  formAction: "https://formspree.io/f/mykgaqdk"
 };
 
 window.DISCIPLINES = [
-  { id: "all", label: "All work" },
   { id: "graphic", label: "Graphic design" },
   { id: "motion", label: "Motion" },
   { id: "ux", label: "UX & product" },
@@ -41,7 +41,7 @@ window.PROJECTS = [
     year: 2026,
     disciplines: ["motion", "graphic"],
     tiles: [
-      { cover: "assets/img/tini-ad-poster.jpg", video: "assets/video/tini-ad-loop.mp4" }
+      { cover: "assets/img/tini-ad-poster.jpg" }
     ],
     meta: [
       ["Client", "Tini Express"],
@@ -96,7 +96,7 @@ window.PROJECTS = [
     kind: "Instagram story ads",
     disciplines: ["graphic", "motion"],
     tiles: [
-      { cover: "assets/img/lumina-sale-poster.jpg", video: "assets/video/lumina-sale-loop.mp4", label: "24-hour sale" }
+      { cover: "assets/img/lumina-sale-poster.jpg", label: "24-hour sale" }
     ],
     meta: [
       ["Role", "Graphic designer"],
@@ -180,9 +180,9 @@ window.PROJECTS = [
     year: 2026,
     disciplines: ["motion", "graphic"],
     tiles: [
-      { cover: "assets/img/wordis-intentional-poster.jpg", video: "assets/video/wordis-intentional-loop.mp4", label: "Intentional 360 reel" },
+      { cover: "assets/img/wordis-intentional-poster.jpg", label: "Intentional 360 reel" },
       { cover: "assets/img/wordis-boosting.jpg", hover: "assets/img/wordis-engagement.jpg", label: "Social posts" },
-      { cover: "assets/img/wordis-talk-poster.jpg", video: "assets/video/wordis-talk-loop.mp4", label: "Talk Is Cheap reel" }
+      { cover: "assets/img/wordis-talk-poster.jpg", label: "Talk Is Cheap reel" }
     ],
     meta: [
       ["Role", "Graphic & motion design intern"],
