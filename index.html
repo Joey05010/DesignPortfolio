@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Andzile, design portfolio</title>
+  <meta name="description" content="Andzile B. Dlamini, a designer in Eswatini. Graphic design, motion, UX and product, web and photography in one place.">
+  <meta property="og:title" content="Andzile, design portfolio">
+  <meta property="og:description" content="Graphic design, motion, UX and product, web and photography by Andzile B. Dlamini.">
+  <meta property="og:image" content="assets/img/tini-ad-poster.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..600&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top" id="top">
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer">
+      <span class="burger" aria-hidden="true"><i></i><i></i></span>
+      <span class="menu-word">Menu</span>
+    </button>
+    <a class="mark" id="mark" href="#/" aria-label="Andzile, home">ANDZILE</a>
+    <nav class="top-links" aria-label="Main">
+      <a href="#/work/all" data-nav="work">Work</a>
+      <a href="#/about" data-nav="about">About</a>
+      <a href="#/about/contact" data-nav="contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="drawer-scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
+    <ul class="drawer-cats" id="drawerCats"></ul>
+    <ul class="drawer-small">
+      <li><a href="#/about">About</a></li>
+      <li><a href="#/about/contact">Contact</a></li>
+      <li><a id="drawerLinkedin" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a id="drawerCases" target="_blank" rel="noopener">UX case studies</a></li>
+    </ul>
+    <p class="drawer-foot">Andzile B. Dlamini, designer in Eswatini.</p>
+  </aside>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="foot">
+    <p>Andzile B. Dlamini, designer in Eswatini. Open to remote work.</p>
+    <p><a id="footLinkedin" target="_blank" rel="noopener">LinkedIn</a> <a href="#/about/contact">Send a note</a></p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" id="lbClose">Close</button>
+    <img id="lbImg" alt="">
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
